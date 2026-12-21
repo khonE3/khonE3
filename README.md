@@ -120,7 +120,6 @@ I'm diving into the world of programming, sharing projects, and building awesome
 ![FastMCP](https://img.shields.io/badge/FastMCP-D97757?style=for-the-badge&logo=python&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-4A90E2?style=for-the-badge&logo=openai&logoColor=white)
 ![LLM](https://img.shields.io/badge/LLM-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Claude Desktop](https://img.shields.io/badge/Claude%20Desktop-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Local AI](https://img.shields.io/badge/Local_AI_(Ollama)-000000?style=for-the-badge&logo=ollama&logoColor=white)
 
 ### 🖥️ Tools
@@ -138,8 +137,8 @@ I'm diving into the world of programming, sharing projects, and building awesome
 ### **🏗️ Architecture & Design Patterns**
 ![Monolithic](https://img.shields.io/badge/Monolithic-673AB7?style=for-the-badge)
 ![Microservices](https://img.shields.io/badge/Microservices-FF5733?style=for-the-badge)
-![MVC](https://img.shields.io/badge/MVC-33B5E5?style=for-the-badge)
 ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-4CAF50?style=for-the-badge)
+![MVC](https://img.shields.io/badge/MVC-33B5E5?style=for-the-badge)
 
 
 </div>
